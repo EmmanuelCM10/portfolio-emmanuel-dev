@@ -3,7 +3,7 @@ import { ArrowRight, MessageSquare } from 'lucide-react'
 
 const stats = [
   { number: '4+', label: 'Anos de experiência' },
-  { number: '20+', label: 'Lojas VTEX' },
+  { number: '50+', label: 'Lojas VTEX' },
   { number: '3', label: 'Empresas' },
 ]
 
