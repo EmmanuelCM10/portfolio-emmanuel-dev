@@ -1,5 +1,6 @@
-import { useRef } from 'react'
-import { motion, useInView } from 'framer-motion'
+import { useRef, useState } from 'react'
+import { motion, useInView, AnimatePresence } from 'framer-motion'
+import { ChevronDown } from 'lucide-react'
 import { experiences } from '../data/experiences'
 
 const fadeUp = {
@@ -14,6 +15,9 @@ const fadeUp = {
 export default function Experience() {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-80px' })
+  const [expanded, setExpanded] = useState<number | null>(null)
+
+  const toggle = (i: number) => setExpanded(expanded === i ? null : i)
 
   return (
     <section
@@ -49,7 +53,7 @@ export default function Experience() {
         Experiência <span style={{ color: 'var(--accent)' }}>Profissional</span>
       </motion.h2>
 
-      <div className="timeline max-w-3xl" style={{ maxWidth: '900px' }}>
+      <div className="timeline" style={{ maxWidth: '900px' }}>
         {experiences.map((exp, i) => (
           <motion.div
             key={`${exp.company}-${i}`}
@@ -59,9 +63,8 @@ export default function Experience() {
             animate={inView ? 'visible' : 'hidden'}
             className="timeline-item"
           >
-            <div
-              className="flex flex-wrap items-baseline justify-between gap-3 mb-3"
-            >
+            {/* Header */}
+            <div className="flex flex-wrap items-baseline justify-between gap-3 mb-3">
               <div>
                 <span
                   className="text-xl font-bold tracking-tight block"
@@ -73,18 +76,62 @@ export default function Experience() {
                   {exp.role}
                 </span>
               </div>
-              <span
-                className="font-mono text-xs"
-                style={{ color: 'var(--text-dim)' }}
-              >
+              <span className="font-mono text-xs" style={{ color: 'var(--text-dim)' }}>
                 {exp.period}
               </span>
             </div>
 
-            <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-muted)' }}>
-              {exp.description}
-            </p>
+            {/* Descrição — desktop: sempre visível */}
+            <div className="hidden md:block">
+              <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-muted)' }}>
+                {exp.description}
+              </p>
+            </div>
 
+            {/* Descrição — mobile: colapsável */}
+            <div className="block md:hidden">
+              <AnimatePresence initial={false}>
+                {expanded === i && (
+                  <motion.div
+                    key="desc"
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                    style={{ overflow: 'hidden' }}
+                  >
+                    <p className="text-sm leading-relaxed mb-3" style={{ color: 'var(--text-muted)' }}>
+                      {exp.description}
+                    </p>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+
+              <button
+                onClick={() => toggle(i)}
+                className="flex items-center gap-1.5 mb-4 transition-colors duration-200"
+                style={{
+                  color: 'var(--accent)',
+                  fontSize: '0.75rem',
+                  fontWeight: 600,
+                  background: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
+                  padding: 0,
+                }}
+              >
+                {expanded === i ? 'Recolher descrição' : 'Ver descrição'}
+                <motion.span
+                  animate={{ rotate: expanded === i ? 180 : 0 }}
+                  transition={{ duration: 0.25 }}
+                  style={{ display: 'inline-flex' }}
+                >
+                  <ChevronDown size={15} />
+                </motion.span>
+              </button>
+            </div>
+
+            {/* Tags */}
             <div className="flex flex-wrap gap-2">
               {exp.tags.map((tag) => (
                 <span
