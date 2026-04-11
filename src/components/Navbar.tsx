@@ -23,7 +23,7 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between transition-all duration-300 ${
-        scrolled ? 'px-6 md:px-10 py-4 md:py-5' : 'px-6 md:px-10 py-5 md:py-6'
+        scrolled ? 'px-6 py-4 md:py-5' : 'px-6 py-5 md:py-6'
       }`}
       style={{
         backdropFilter: 'blur(20px)',
@@ -43,7 +43,7 @@ export default function Navbar() {
           className="font-sans text-xs font-light tracking-widest uppercase"
           style={{ color: 'var(--text-muted)' }}
         >
-          DEV
+          DEVELOPER
         </span>
       </a>
 
