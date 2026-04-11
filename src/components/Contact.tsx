@@ -66,7 +66,7 @@ export default function Contact() {
         variants={fadeUp}
         initial="hidden"
         animate={inView ? 'visible' : 'hidden'}
-        className="contact-glow relative overflow-hidden max-w-xl mx-auto rounded-3xl px-12 py-16"
+        className="contact-glow relative overflow-hidden max-w-xl mx-auto rounded-3xl px-6 py-10 md:px-12 md:py-16"
         style={{
           background: 'var(--surface)',
           border: '1px solid rgba(255,255,255,0.06)',
@@ -90,7 +90,7 @@ export default function Contact() {
                 href={link.href}
                 target={link.external ? '_blank' : undefined}
                 rel={link.external ? 'noopener noreferrer' : undefined}
-                className="flex items-center gap-3 px-6 py-4 rounded-xl text-sm transition-all duration-300 text-left"
+                className="flex items-center gap-3 px-4 py-4 rounded-xl text-sm transition-all duration-300 text-left min-w-0 overflow-hidden"
                 style={{ background: 'var(--surface2)', color: 'var(--text)' }}
                 whileHover={{
                   background: 'rgba(0,229,160,0.08)',
@@ -103,7 +103,7 @@ export default function Contact() {
                 >
                   {link.icon}
                 </span>
-                {link.label}
+                <span className="truncate min-w-0">{link.label}</span>
               </motion.a>
             ))}
           </div>
