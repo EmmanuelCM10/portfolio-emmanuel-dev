@@ -148,7 +148,7 @@ export default function Portfolio() {
         variants={fadeUp}
         initial="hidden"
         animate={inView ? 'visible' : 'hidden'}
-        style={{ paddingLeft: '60px' }}
+        style={{ paddingLeft: '24px' }}
       >
         <div ref={trackRef} style={{ overflow: 'visible', cursor: 'grab' }}>
           <motion.div

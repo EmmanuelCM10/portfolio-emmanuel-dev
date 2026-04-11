@@ -104,7 +104,38 @@ export default function Skills() {
           Soft <span style={{ color: 'var(--accent2)' }}>Skills</span>
         </motion.h2>
 
-        <div className="grid gap-4" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))' }}>
+        {/* Mobile: carrossel com scroll snap */}
+        <div
+          className="md:hidden flex gap-4 overflow-x-auto pb-2"
+          style={{
+            scrollSnapType: 'x mandatory',
+            scrollbarWidth: 'none',
+            msOverflowStyle: 'none',
+            WebkitOverflowScrolling: 'touch',
+          }}
+        >
+          {softSkills.map((s) => (
+            <div
+              key={s.title}
+              className="flex-shrink-0 text-center p-6 rounded-xl"
+              style={{
+                width: 'calc(75vw)',
+                scrollSnapAlign: 'center',
+                background: 'var(--surface2)',
+                border: '1px solid rgba(255,255,255,0.04)',
+              }}
+            >
+              <span className="text-2xl mb-2.5 block">{s.emoji}</span>
+              <h4 className="text-sm font-semibold mb-1.5">{s.title}</h4>
+              <p className="text-xs leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+                {s.description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Desktop: grid */}
+        <div className="hidden md:grid gap-4" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))' }}>
           {softSkills.map((s, i) => (
             <motion.div
               key={s.title}
