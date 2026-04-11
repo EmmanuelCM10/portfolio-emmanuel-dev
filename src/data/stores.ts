@@ -560,4 +560,28 @@ export const stores: Store[] = [
     stack: ['VTEX IO', 'React', 'Sass'],
     url: 'https://www.rommanel.com.br/',
   },
+  {
+    platform: 'VTEX IO',
+    logoText: 'Pisolar',
+    name: 'Pisolar',
+    description: 'E-commerce de energia solar e produtos sustentáveis. VTEX IO com componentes de catálogo técnico e experiência de compra especializada.',
+    stack: ['VTEX IO', 'React', 'TypeScript'],
+    url: 'https://www.pisolar.com.br/',
+  },
+  {
+    platform: 'VTEX IO',
+    logoText: 'Nossa Farmácia',
+    name: 'Nossa Farmácia',
+    description: 'E-commerce de farmácia portuguesa. VTEX IO com adaptações de localização, catálogo de medicamentos e experiência de compra acessível.',
+    stack: ['VTEX IO', 'React', 'Sass'],
+    url: 'https://www.nossafarmacia.pt/',
+  },
+  {
+    platform: 'VTEX IO',
+    logoText: 'Zona Criativa',
+    name: 'Zona Criativa',
+    description: 'Loja de produtos criativos, papelaria e presentes. VTEX IO com vitrine temática e componentes de produto interativos.',
+    stack: ['VTEX IO', 'React', 'CSS Modules'],
+    url: 'https://www.zonacriativa.com.br/',
+  },
 ]
