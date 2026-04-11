@@ -43,7 +43,7 @@ export default function Navbar() {
           className="font-sans text-xs font-light tracking-widest uppercase"
           style={{ color: 'var(--text-muted)' }}
         >
-          DEVELOPER
+          DEV
         </span>
       </a>
 
