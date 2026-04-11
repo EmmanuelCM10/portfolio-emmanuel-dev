@@ -21,7 +21,7 @@ export const skills: Skill[] = [
   },
   {
     emoji: '⚛️',
-    title: 'React & TypeScript',
+    title: 'React & JavaScript/TypeScript',
     description:
       'Componentes customizados, hooks, gerenciamento de estado, integração com APIs e tipagem segura para projetos escaláveis.',
     techs: ['React', 'TypeScript', 'Redux', 'Hooks', 'Context API'],
