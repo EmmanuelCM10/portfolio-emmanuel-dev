@@ -44,7 +44,48 @@ export default function Skills() {
           Hard <span style={{ color: 'var(--accent)' }}>Skills</span>
         </motion.h2>
 
-        <div className="grid gap-6" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
+        {/* Mobile: carrossel com scroll snap */}
+        <div
+          className="md:hidden flex gap-4 overflow-x-auto pb-2"
+          style={{
+            scrollSnapType: 'x mandatory',
+            scrollbarWidth: 'none',
+            WebkitOverflowScrolling: 'touch',
+          }}
+        >
+          {skills.map((skill) => (
+            <div
+              key={skill.title}
+              className="flex-shrink-0 skill-card rounded-2xl p-6"
+              style={{
+                width: 'calc(80vw)',
+                scrollSnapAlign: 'center',
+                background: 'var(--surface)',
+                border: '1px solid rgba(255,255,255,0.04)',
+              }}
+            >
+              <span className="text-3xl mb-4 block">{skill.emoji}</span>
+              <h3 className="text-base font-semibold mb-2">{skill.title}</h3>
+              <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--text-muted)' }}>
+                {skill.description}
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {skill.techs.map((tech) => (
+                  <span
+                    key={tech}
+                    className="font-mono text-xs px-2.5 py-1 rounded-md"
+                    style={{ background: 'var(--surface2)', color: 'var(--text-muted)' }}
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Desktop: grid */}
+        <div className="hidden md:grid gap-6" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
           {skills.map((skill, i) => (
             <motion.div
               key={skill.title}
