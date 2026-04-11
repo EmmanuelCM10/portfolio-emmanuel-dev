@@ -23,7 +23,7 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between transition-all duration-300 ${
-        scrolled ? 'px-6 py-4 md:py-5' : 'px-6 py-5 md:py-6'
+        scrolled ? 'px-6 py-4 lg:py-5' : 'px-6 py-5 lg:py-6'
       }`}
       style={{
         backdropFilter: 'blur(20px)',
@@ -48,7 +48,7 @@ export default function Navbar() {
       </a>
 
       {/* Desktop links */}
-      <ul className="hidden md:flex items-center gap-8 list-none">
+      <ul className="hidden lg:flex items-center gap-8 list-none">
         {navLinks.map((link) => (
           <li key={link.href}>
             <a
@@ -67,7 +67,7 @@ export default function Navbar() {
       {/* CTA */}
       <a
         href="mailto:emmanuel.meireles30@gmail.com"
-        className="hidden md:inline-flex items-center gap-2 text-xs font-semibold tracking-wide px-6 py-2.5 rounded-full transition-all duration-300"
+        className="hidden lg:inline-flex items-center gap-2 text-xs font-semibold tracking-wide px-6 py-2.5 rounded-full transition-all duration-300"
         style={{ background: 'var(--accent)', color: 'var(--bg)' }}
         onMouseEnter={(e) => {
           ;(e.currentTarget as HTMLElement).style.boxShadow = '0 0 30px rgba(0,229,160,0.35)'
@@ -84,7 +84,7 @@ export default function Navbar() {
 
       {/* Mobile hamburger */}
       <button
-        className="md:hidden p-2 rounded-lg transition-colors"
+        className="lg:hidden p-2 rounded-lg transition-colors"
         style={{ color: 'var(--text)' }}
         onClick={() => setMenuOpen(!menuOpen)}
         aria-label="Menu"
@@ -100,7 +100,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="absolute top-full left-0 right-0 md:hidden"
+            className="absolute top-full left-0 right-0 lg:hidden"
             style={{
               background: 'var(--surface)',
               borderBottom: '1px solid rgba(255,255,255,0.06)',
