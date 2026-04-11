@@ -18,7 +18,7 @@ const fadeUp = {
 
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center relative overflow-hidden" style={{ padding: '120px 60px 80px' }}>
+    <section className="min-h-screen flex items-center relative overflow-hidden" style={{ padding: '120px 24px 80px' }}>
       {/* Orb */}
       <div className="orb hidden lg:block" />
 
