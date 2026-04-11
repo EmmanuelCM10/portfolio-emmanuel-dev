@@ -36,7 +36,7 @@ export default function Contact() {
   const inView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section id="contact" ref={ref} style={{ padding: '100px 60px', textAlign: 'center' }}>
+    <section id="contact" ref={ref} style={{ padding: '100px 24px', textAlign: 'center' }}>
       <motion.div
         custom={0}
         variants={fadeUp}

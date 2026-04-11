@@ -24,7 +24,7 @@ export default function Experience() {
       id="experience"
       ref={ref}
       style={{
-        padding: '100px 60px',
+        padding: '100px 24px',
         background: 'var(--surface)',
         borderTop: '1px solid rgba(255,255,255,0.04)',
         borderBottom: '1px solid rgba(255,255,255,0.04)',

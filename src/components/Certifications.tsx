@@ -16,7 +16,7 @@ export default function Certifications() {
   const inView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section id="certifications" ref={ref} style={{ padding: '100px 60px' }}>
+    <section id="certifications" ref={ref} style={{ padding: '100px 24px' }}>
       <motion.div
         custom={0}
         variants={fadeUp}

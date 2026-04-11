@@ -18,7 +18,7 @@ export default function Skills() {
   const softInView = useInView(softRef, { once: true, margin: '-80px' })
 
   return (
-    <section id="skills" style={{ padding: '100px 60px' }}>
+    <section id="skills" style={{ padding: '100px 24px' }}>
       {/* Hard Skills */}
       <div ref={hardRef}>
         <motion.div
