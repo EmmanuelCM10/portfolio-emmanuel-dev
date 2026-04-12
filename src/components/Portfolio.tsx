@@ -225,7 +225,7 @@ export default function Portfolio() {
                     {store.description}
                   </p>
                   <div className="flex flex-wrap gap-1.5">
-                    {store.stack.map((tag) => (
+                    {['React.js', 'JavaScript/TypeScript', 'CSS/SASS', 'Node.js/GraphQL'].map((tag) => (
                       <span
                         key={tag}
                         className="font-mono text-xs px-2.5 py-1 rounded-md"

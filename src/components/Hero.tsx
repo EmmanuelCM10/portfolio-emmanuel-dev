@@ -54,7 +54,7 @@ export default function Hero() {
           Meireles
           <br />
           <span className="relative inline-block" style={{ color: 'var(--accent)' }}>
-            Front-End VTEX
+            Desenvolvedor Front-End
             <span
               className="absolute bottom-1 left-0 right-0 rounded-sm"
               style={{ height: '3px', background: 'var(--accent)', opacity: 0.3 }}
