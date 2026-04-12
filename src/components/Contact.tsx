@@ -26,7 +26,7 @@ const contactLinks = [
   {
     icon: <Linkedin size={20} />,
     label: 'linkedin.com/in/emmanuelmeireles',
-    href: 'https://linkedin.com/in/emmanuelmeireles',
+    href: 'https://www.linkedin.com/in/emmanuel-meireles/',
     external: true,
   },
 ]
