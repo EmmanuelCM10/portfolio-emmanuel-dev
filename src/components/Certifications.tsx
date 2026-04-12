@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
+import { ExternalLink } from 'lucide-react'
 import { certifications } from '../data/certifications'
 
 const fadeUp = {
@@ -62,10 +63,22 @@ export default function Certifications() {
             >
               {cert.icon}
             </div>
-            <div>
+            <div className="flex-1 min-w-0">
               <h4 className="text-sm font-semibold mb-1 leading-snug">{cert.title}</h4>
               <p className="text-xs" style={{ color: 'var(--text-dim)' }}>{cert.institution}</p>
             </div>
+            <a
+              href={cert.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-shrink-0 mt-0.5 transition-colors"
+              style={{ color: 'var(--text-dim)' }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--accent3)')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--text-dim)')}
+              aria-label={`Ver certificado: ${cert.title}`}
+            >
+              <ExternalLink size={15} />
+            </a>
           </motion.div>
         ))}
       </div>
