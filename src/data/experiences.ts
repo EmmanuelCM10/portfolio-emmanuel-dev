@@ -9,7 +9,7 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     company: 'Stefanini Group',
-    role: 'Desenvolvedor Front-End Sênior — atendendo a Cencosud',
+    role: 'Desenvolvedor Front-End Sênior',
     period: 'Jun 2026 – Presente',
     description:
       'Responsável pelo desenvolvimento front-end de soluções digitais de e-commerce do segmento de varejo, atendendo a Cencosud pela Stefanini. Desenvolvo e mantenho interfaces em React e JavaScript dentro do ambiente VTEX, com integração de APIs e serviços para funcionalidades como o checkout. Atuo em colaboração com squads multidisciplinares (Produto, Design, Back-End e QA), garantindo acessibilidade e responsividade em todas as páginas desenvolvidas, em Scrum com sprints de 2 semanas gerenciadas via Jira.',
