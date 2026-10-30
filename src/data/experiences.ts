@@ -8,11 +8,19 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    company: 'Stefanini Group',
+    role: 'Desenvolvedor Front-End Sênior — atendendo a Cencosud',
+    period: 'Jun 2026 – Presente',
+    description:
+      'Responsável pelo desenvolvimento front-end de soluções digitais de e-commerce do segmento de varejo, atendendo a Cencosud pela Stefanini. Desenvolvo e mantenho interfaces em React e JavaScript dentro do ambiente VTEX, com integração de APIs e serviços para funcionalidades como o checkout. Atuo em colaboração com squads multidisciplinares (Produto, Design, Back-End e QA), garantindo acessibilidade e responsividade em todas as páginas desenvolvidas, em Scrum com sprints de 2 semanas gerenciadas via Jira.',
+    tags: ['HTML', 'CSS', 'Tailwind CSS', 'JavaScript', 'React.js', 'TypeScript', 'GraphQL', 'Node.js', 'VTEX IO', 'VTEX CMS', 'VTEX FastStore', 'Git', 'GitFlow', 'GitLab', 'CI/CD', 'Bitbucket', 'Metodologias Ágeis', 'Figma', 'SEO'],
+  },
+  {
     company: 'FullCommerce Brasil',
     role: 'Desenvolvedor Front-End Pleno',
-    period: 'Mai 2025 – Presente',
+    period: 'Mai 2025 – Jun 2026',
     description:
-      'Responsável pelo desenvolvimento e evolução de múltiplas lojas e-commerce na plataforma VTEX na FullCommerce Brasil, atuando como desenvolvedor pleno em projetos que vão da implementação de novas funcionalidades à otimização de performance e usabilidade. Desenvolvo componentes customizados em React + TypeScript dentro do ecossistema VTEX IO, com foco direto na otimização de Web Vitals (LCP, CLS, FID) para maximizar SEO e conversão. Implemento layouts responsivos pixel-perfect para Desktop, Tablet e Mobile seguindo design systems, com versionamento rigoroso via Git/GitLab no fluxo GitFlow e code reviews em cada entrega. Atuo em colaboração constante com equipes de UX/UI, QA e Back-End em um ambiente ágil completo — dailies, plannings, reviews e retrospectivas — garantindo entregas consistentes e de alta qualidade em um ritmo contínuo de evolução.',
+      'Responsável pelo desenvolvimento e evolução de múltiplas lojas e-commerce na plataforma VTEX na FullCommerce Brasil, atuando como desenvolvedor pleno em projetos que vão da implementação de novas funcionalidades à otimização de performance e usabilidade. Desenvolvi componentes customizados em React + TypeScript dentro do ecossistema VTEX IO, com foco direto na otimização de Web Vitals (LCP, CLS, FID) para maximizar SEO e conversão. Implementei layouts responsivos pixel-perfect para Desktop, Tablet e Mobile seguindo design systems, com versionamento rigoroso via Git/GitLab no fluxo GitFlow e code reviews em cada entrega. Atuei em colaboração constante com equipes de UX/UI, QA e Back-End em um ambiente ágil completo — dailies, plannings, reviews e retrospectivas — garantindo entregas consistentes e de alta qualidade em um ritmo contínuo de evolução.',
     tags: ['HTML', 'CSS', 'Tailwind CSS', 'JavaScript', 'React.js', 'TypeScript', 'GraphQL', 'Node.js', 'VTEX IO', 'VTEX CMS', 'VTEX FastStore', 'Git', 'GitFlow', 'GitLab', 'CI/CD', 'Bitbucket', 'Metodologias Ágeis', 'Figma', 'SEO'],
   },
   {

@@ -2,9 +2,9 @@ import { motion } from 'framer-motion'
 import { ArrowRight, MessageSquare } from 'lucide-react'
 
 const stats = [
-  { number: '4+', label: 'Anos de experiência' },
+  { number: '5', label: 'Anos de experiência' },
   { number: '70+', label: 'Lojas VTEX' },
-  { number: '3', label: 'Empresas' },
+  { number: '4', label: 'Empresas' },
 ]
 
 const fadeUp = {
@@ -71,7 +71,7 @@ export default function Hero() {
           className="text-lg max-w-xl mb-10 font-light leading-relaxed"
           style={{ color: 'var(--text-muted)' }}
         >
-          Transformo layouts em experiências de e-commerce de alta performance. +4 anos
+          Transformo layouts em experiências de e-commerce de alta performance. 5 anos
           construindo lojas VTEX que convertem, com React, TypeScript e obsessão por cada
           pixel.
         </motion.p>
